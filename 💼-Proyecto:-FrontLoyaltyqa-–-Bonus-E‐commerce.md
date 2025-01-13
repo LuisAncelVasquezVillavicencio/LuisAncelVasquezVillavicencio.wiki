@@ -1,4 +1,3 @@
-# 💼 Proyecto: FrontLoyaltyqa – Bonus E-commerce
 ## Rol: Frontend & Arquitecto de la Solución
 ### Empresa: [Bonus](https://bonus.pe/)
 
